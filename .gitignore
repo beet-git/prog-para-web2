@@ -1,12 +1,8 @@
-# ==========================================================================
-# .gitignore — Aula 04 (To-Do List / Introdução a API REST)
-# ==========================================================================
-
 # Material do professor (mantido fora do repositório dos alunos).
 ROTEIRO-AULA.md
 *.pdf
 
-# Dependências (recriadas com `npm install`).
+# Dependências (recriadas com npm install).
 node_modules/
 
 # Build do frontend (Vite).
@@ -20,3 +16,14 @@ npm-debug.log*
 # Sistema
 .DS_Store
 Thumbs.db
+
+# Arquivos do projeto MVC
+projeto-mvc/vendor/
+projeto-mvc/node_modules/
+projeto-mvc/.env
+projeto-mvc/database/database.sqlite
+projeto-mvc/temp/
+
+# Arquivos do projeto API e React
+projeto-api/node_modules/
+projeto-react/node_modules/
